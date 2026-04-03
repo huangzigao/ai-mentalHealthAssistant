@@ -1,0 +1,2 @@
+# ai-mentalHealthAssistant
+studyProject1
